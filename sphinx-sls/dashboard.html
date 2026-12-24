@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SLS | Sphinx University Learning Management System</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- Overlay for sidebar -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-semester">
+      <i class="fa-regular fa-calendar"></i>
+      <div>
+        <div class="sem-title">Fall - 2026-2027</div>
+        <div class="sem-sub">Current Semester</div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="nav-item active">
+        <span class="nav-icon"><i class="fa-solid fa-house"></i></span>
+        <span class="nav-text">Home</span>
+      </a>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-user"></i></span>
+        <span class="nav-text">Personal Information</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-regular fa-circle-dot"></i></span>
+        <span class="nav-text">Courses External</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-regular fa-file-lines"></i></span>
+        <span class="nav-text">Documents Requests</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-regular fa-clock"></i></span>
+        <span class="nav-text">Study History</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-bullhorn"></i></span>
+        <span class="nav-text">Surveys & Announce.</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <!-- Exams & Grades - INTERACTIVE -->
+      <div class="nav-group">
+        <div class="nav-item has-submenu" id="examsGradesBtn">
+          <span class="nav-icon"><i class="fa-solid fa-circle-question"></i></span>
+          <span class="nav-text">Exams & Grades</span>
+          <i class="fa-solid fa-chevron-down arrow"></i>
+        </div>
+        <div class="submenu" id="examsSubmenu">
+          <div class="submenu-item no-action">
+            <span class="sub-arrow">›</span> Exams Schedule
+          </div>
+          <a href="final-results.html" class="submenu-item">
+            <span class="sub-arrow">›</span> Final Result
+          </a>
+          <div class="submenu-item no-action">
+            <span class="sub-arrow">›</span> Grades Book
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-coins"></i></span>
+        <span class="nav-text">Financial</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-list"></i></span>
+        <span class="nav-text">Placements</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-regular fa-circle-dot"></i></span>
+        <span class="nav-text">Others</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-list"></i></span>
+        <span class="nav-text">E-Learning</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-regular fa-file-lines"></i></span>
+        <span class="nav-text">Academic Reg.</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action semester-works">
+        <span class="nav-icon"><i class="fa-solid fa-flask"></i></span>
+        <span class="nav-text">Semester Works</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-music"></i></span>
+        <span class="nav-text">Stud. Activities</span>
+        <span class="badge-raya">رعاية</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+    </nav>
+  </aside>
+
+  <!-- Top Header -->
+  <header class="main-header">
+    <div class="header-left">
+      <button class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="brand">
+        <span class="brand-title">SLS</span>
+        <span class="brand-sub">Sphinx University Learning Management System</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <button class="icon-btn"><i class="fa-solid fa-gear"></i></button>
+    </div>
+  </header>
+
+  <!-- Semester Bar -->
+  <div class="semester-bar">
+    <i class="fa-regular fa-calendar"></i>
+    <div>
+      <span class="sem-main">Fall - 2026-2027</span>
+      <small>Current Semester</small>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="content">
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <i class="fa-solid fa-house"></i> Home
+    </div>
+
+    <!-- Welcome Card -->
+    <section class="welcome-card">
+      <h2 class="welcome-title">Welcome back,</h2>
+      <h1 class="student-name" id="student-name">Fares Ayman Elsayed Ali</h1>
+      <p class="welcome-msg">
+        Congratulations, You are now on the electronic portal of delta university for science and technology on its cloud servers.
+      </p>
+      <p class="welcome-msg">
+        We're glad you're here, and will be happy to help you.
+      </p>
+    </section>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab active" data-tab="files"><i class="fa-solid fa-folder"></i> Files</button>
+      <button class="tab" data-tab="events"><i class="fa-regular fa-calendar-days"></i> Today Events</button>
+      <button class="tab" data-tab="notifications"><i class="fa-solid fa-bell"></i> Latest Notifications</button>
+    </div>
+
+    <!-- Tab Content -->
+    <div class="tab-content">
+      <div id="tab-files" class="tab-pane active">
+        <div class="notif-box">
+          <div class="notif-header">
+            <i class="fa-solid fa-comment"></i> Latest Messages
+          </div>
+          <div class="empty-state">
+            <i class="fa-regular fa-file"></i>
+            <p>No Files found for you.</p>
+          </div>
+        </div>
+      </div>
+      <div id="tab-events" class="tab-pane">
+        <div class="empty-state">
+          <i class="fa-regular fa-calendar"></i>
+          <p>No events today.</p>
+        </div>
+      </div>
+      <div id="tab-notifications" class="tab-pane">
+        <div class="empty-state">
+          <i class="fa-regular fa-bell"></i>
+          <p>No notifications found for you yet.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Profile Card -->
+    <section class="profile-card">
+      <div class="profile-header">
+        <div class="avatar">
+          <img src="assets/profile.jpg" alt="Fares Ayman Elsayed Ali">
+        </div>
+        <div class="profile-info">
+          <h3 id="profile-name">Fares Ayman Elsayed Ali</h3>
+          <p class="student-id"><i class="fa-solid fa-id-card"></i> 52510147</p>
+        </div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat">
+          <span class="stat-value">1</span>
+          <span class="stat-label">LEVEL</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">3.6</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">59</span>
+          <span class="stat-label">TPH</span>
+        </div>
+      </div>
+
+      <div class="about-section">
+        <h4 class="section-title">ABOUT ME</h4>
+        <div class="info-list">
+          <div class="info-item">
+            <span class="label">FACULTY:</span>
+            <span class="value">Oral and Dental Medicine</span>
+          </div>
+          <div class="info-item">
+            <span class="label">PROGRAM:</span>
+            <span class="value">Oral and Dental Medicine - new</span>
+          </div>
+          <div class="info-item">
+            <span class="label">GUIDE:</span>
+            <span class="value">Ahmed Abo Taleb Ibrahim Omran</span>
+          </div>
+          <div class="info-item">
+            <span class="label">STATUS:</span>
+            <span class="value status-regular"><span class="dot"></span> Regular</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="graduation-section">
+        <h4 class="section-title">GRADUATION INFO.</h4>
+        <div class="progress-circle">
+          <svg viewBox="0 0 120 120">
+            <circle class="bg" cx="60" cy="60" r="52"></circle>
+            <circle class="progress" cx="60" cy="60" r="52"
+                    stroke-dasharray="326.7"
+                    stroke-dashoffset="200"></circle>
+          </svg>
+          <div class="circle-text">
+            <span class="hours">140<span class="hrs">Hrs</span></span>
+            <span class="grad-label">to be Graduated</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom Nav -->
+  <nav class="bottom-nav">
+    <a href="#" class="nav-btn help">
+      <i class="fa-solid fa-circle-question"></i>
+      Help & Suggestions
+    </a>
+    <a href="#" class="nav-btn videos">
+      <i class="fa-solid fa-play"></i>
+      Product Videos
+    </a>
+  </nav>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

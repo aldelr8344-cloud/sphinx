@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Results | SLS</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/final-results.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- Overlay for sidebar -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Sidebar (same as dashboard) -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-semester">
+      <i class="fa-regular fa-calendar"></i>
+      <div>
+        <div class="sem-title">Fall - 2026-2027</div>
+        <div class="sem-sub">Current Semester</div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="nav-item">
+        <span class="nav-icon"><i class="fa-solid fa-house"></i></span>
+        <span class="nav-text">Home</span>
+      </a>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-user"></i></span>
+        <span class="nav-text">Personal Information</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-regular fa-circle-dot"></i></span>
+        <span class="nav-text">Courses External</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-regular fa-file-lines"></i></span>
+        <span class="nav-text">Documents Requests</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-regular fa-clock"></i></span>
+        <span class="nav-text">Study History</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-bullhorn"></i></span>
+        <span class="nav-text">Surveys & Announce.</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-group">
+        <div class="nav-item has-submenu open" id="examsGradesBtn">
+          <span class="nav-icon"><i class="fa-solid fa-circle-question"></i></span>
+          <span class="nav-text">Exams & Grades</span>
+          <i class="fa-solid fa-chevron-down arrow"></i>
+        </div>
+        <div class="submenu open" id="examsSubmenu">
+          <div class="submenu-item no-action">
+            <span class="sub-arrow">›</span> Exams Schedule
+          </div>
+          <a href="final-results.html" class="submenu-item active-sub">
+            <span class="sub-arrow">›</span> Final Result
+          </a>
+          <div class="submenu-item no-action">
+            <span class="sub-arrow">›</span> Grades Book
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-coins"></i></span>
+        <span class="nav-text">Financial</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-list"></i></span>
+        <span class="nav-text">Placements</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-regular fa-circle-dot"></i></span>
+        <span class="nav-text">Others</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-list"></i></span>
+        <span class="nav-text">E-Learning</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-regular fa-file-lines"></i></span>
+        <span class="nav-text">Academic Reg.</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action semester-works">
+        <span class="nav-icon"><i class="fa-solid fa-flask"></i></span>
+        <span class="nav-text">Semester Works</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+
+      <div class="nav-item no-action">
+        <span class="nav-icon"><i class="fa-solid fa-music"></i></span>
+        <span class="nav-text">Stud. Activities</span>
+        <span class="badge-raya">رعاية</span>
+        <i class="fa-solid fa-chevron-down arrow"></i>
+      </div>
+    </nav>
+  </aside>
+
+  <!-- Top Header -->
+  <header class="main-header">
+    <div class="header-left">
+      <button class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="brand">
+        <span class="brand-title">SLS</span>
+        <span class="brand-sub">Sphinx University Learning Management System</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <button class="icon-btn"><i class="fa-solid fa-gear"></i></button>
+    </div>
+  </header>
+
+  <!-- Semester Bar -->
+  <div class="semester-bar">
+    <i class="fa-regular fa-calendar"></i>
+    <div>
+      <span class="sem-main">Fall - 2026-2027</span>
+      <small>Current Semester</small>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="content">
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <a href="dashboard.html"><i class="fa-solid fa-house"></i> Home</a>
+    </div>
+
+    <!-- Page Title -->
+    <div class="page-header">
+      <h1 class="page-title">
+        Final Results
+        <a href="#" class="watch-video"><i class="fa-solid fa-video"></i> Watch Video</a>
+      </h1>
+      <p class="page-desc">List of courses that is registered at the current semester with final grade.</p>
+    </div>
+
+    <!-- Courses List Card -->
+    <div class="courses-card">
+      <div class="courses-header">COURSES LIST</div>
+
+      <div class="semester-result">
+        <div class="sem-result-title">Semester Result: <strong>2026-2027</strong></div>
+        <div class="gpa-row">
+          <span class="gpa-badge">SGPA: <b>3.6 / 4</b></span>
+          <span class="gpa-badge">CGPA: <b>3.6 / 4</b></span>
+        </div>
+      </div>
+
+      <div class="courses-list">
+        <div class="course-item">
+          <div class="course-status">
+            <i class="fa-solid fa-check"></i>
+            <span>Passed</span>
+          </div>
+          <div class="course-info">
+            <div class="course-name">BMS 106 - General Anatomy 2</div>
+            <div class="course-grade">Grade: <span class="grade-pill">A-</span></div>
+          </div>
+        </div>
+
+        <div class="course-item">
+          <div class="course-status">
+            <i class="fa-solid fa-check"></i>
+            <span>Passed</span>
+          </div>
+          <div class="course-info">
+            <div class="course-name">BMS 107 - Physiology 2</div>
+            <div class="course-grade">Grade: <span class="grade-pill">B</span></div>
+          </div>
+        </div>
+
+        <div class="course-item">
+          <div class="course-status">
+            <i class="fa-solid fa-check"></i>
+            <span>Passed</span>
+          </div>
+          <div class="course-info">
+            <div class="course-name">BMS 108 - Biochemistry 2</div>
+            <div class="course-grade">Grade: <span class="grade-pill">B</span></div>
+          </div>
+        </div>
+
+        <div class="course-item">
+          <div class="course-status">
+          <i class="fa-solid fa-check"></i>
+            <span>Passed</span>
+          </div>
+          <div class="course-info">
+            <div class="course-name">BMS 109 - Histology 2</div>
+            <div class="course-grade">Grade: <span class="grade-pill">B</span></div>
+          </div>
+        </div>
+
+        <div class="course-item">
+          <div class="course-status">
+            <i class="fa-solid fa-check"></i>
+            <span>Passed</span>
+          </div>
+          <div class="course-info">
+            <div class="course-name">DANA 102 - Dental Anatomy 2</div>
+            <div class="course-grade">Grade: <span class="grade-pill">B-</span></div>
+          </div>
+        </div>
+
+        <div class="course-item">
+          <div class="course-status">
+            <i class="fa-solid fa-check"></i>
+            <span>Passed</span>
+          </div>
+          <div class="course-info">
+            <div class="course-name">DBM 102 - Dental Biomaterial 2</div>
+            <div class="course-grade">Grade: <span class="grade-pill">A-</span></div>
+          </div>
+        </div>
+
+        <div class="course-item">
+          <div class="course-status">
+            <i class="fa-solid fa-check"></i>
+            <span>Passed</span>
+          </div>
+          <div class="course-info">
+            <div class="course-name">DBM 103 - Biophysics</div>
+            <div class="course-grade">Grade: <span class="grade-pill">B</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
+
+
+
+

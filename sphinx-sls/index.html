@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sphinx Portal | Sphinx University</title>
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="top-bar">
+    <img src="assets/logo.png" alt="Sphinx University" class="logo">
+  </div>
+
+  <div class="login-container">
+    <div class="login-box">
+      <div class="input-group">
+        <i class="fa-solid fa-user"></i>
+        <input type="text" id="username" placeholder="Username" autocomplete="username">
+      </div>
+
+      <div class="radio-group">
+        <label><input type="radio" name="usertype" value="student" checked> Student</label>
+        <label><input type="radio" name="usertype" value="graduate"> Graduate</label>
+        <label><input type="radio" name="usertype" value="parent"> Parent</label>
+        <label><input type="radio" name="usertype" value="staff"> Staff</label>
+      </div>
+
+      <div class="input-group">
+        <i class="fa-solid fa-key"></i>
+        <input type="password" id="password" placeholder="Password" autocomplete="current-password">
+      </div>
+
+      <a href="#" class="forgot">Forgot your password?</a>
+
+      <button class="login-btn" onclick="handleLogin()">Login</button>
+
+      <p class="hint">For testing: Username <b>admin</b> or <b>52510147</b> | Password <b>1234</b></p>
+    </div>
+  </div>
+
+  <a href="#" class="support-btn">Technical Support</a>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

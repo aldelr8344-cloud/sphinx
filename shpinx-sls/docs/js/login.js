@@ -6,7 +6,7 @@ function handleLogin() {
   const validUsers = {
     'admin': '1234',
     '52510147': '1234',
-    'student': '52510147'
+    'student': '1234'
   };
 
   if (validUsers[username] && validUsers[username] === password) {
